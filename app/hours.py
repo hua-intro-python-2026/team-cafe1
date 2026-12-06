@@ -3,7 +3,7 @@
 #That means that the cafeteria is open for 15 hours a day
 
 def is_open(hour):
- if hour <0 or hour>24:
+ if hour <0 or hour>=24:
     return False
  elif hour>=7 and hour<22:
     return True
