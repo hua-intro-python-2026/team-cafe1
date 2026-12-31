@@ -39,4 +39,4 @@ class RecordStore:
         dicts = [] #we create an empty list to store the orders as dictionaries
         for r in self.records: #for each order in the records list
             dicts.append(r.to_dict()) #we convert the order to a dictionary using the to_dict method and add it to the dicts list
-        save_records(path, dicts) #we save the orders as dictionaries to the CSV file using the save_records function
+        save_records(dicts,path) #we save the orders as dictionaries to the CSV file using the save_records function
